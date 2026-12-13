@@ -1,0 +1,314 @@
+# 格式：英文原文、制表符、简体中文。分段链接的每个文本节点也要单独翻译。
+# 标题和说明
+Project Zomboid Map (Build 42): Interactive B42 World Map	《僵尸毁灭工程》B42 互动世界地图
+Interactive Project Zomboid Build 42 map. Zoom into every building, switch floors and basements, and link to any square in Muldraugh, West Point and Louisville.	《僵尸毁灭工程》B42 互动地图。放大查看建筑内部，切换楼层和地下室，还能分享马尔德劳、西点镇、路易斯维尔等地任意一格的链接。
+Zoom into every building, switch floors and basements, and share a link to any square of the Build 42 world.	放大查看建筑内部，切换楼层和地下室，分享 B42 世界中任意一格的链接。
+Aerial view of downtown Muldraugh on the Project Zomboid Build 42 map	《僵尸毁灭工程》B42 地图中的马尔德劳镇中心鸟瞰图
+Project Zomboid Map (Build 42)	《僵尸毁灭工程》地图（B42）
+Project Zomboid B42 Map	《僵尸毁灭工程》B42 地图
+Project Zomboid Map	《僵尸毁灭工程》地图
+Project Zomboid	《僵尸毁灭工程》
+An interactive, <b>community-made</b> world map for Project Zomboid Build 42. Zoom from the full Knox Country overview down to individual rooms, switch between floors and basements, and copy a link to any square. Map version {version}.	这张《僵尸毁灭工程》B42 互动世界地图由玩家社区制作。你可以从诺克斯地区全景一路放大到单个房间，切换楼层和地下室，复制任意一格的链接。地图版本为 {version}。
+An interactive,	这张由
+community-made	玩家社区制作
+world map for Project Zomboid Build 42. Zoom from the full Knox Country overview down to individual rooms, switch between floors and basements, and copy a link to any square. Map version	的《僵尸毁灭工程》B42 互动世界地图，可以从诺克斯地区全景一路放大到单个房间，切换楼层和地下室，还能复制任意一格的链接。地图版本为
+FAQ	常见问题
+How do I change floors or see basements?	怎么切换楼层或查看地下室？
+Use the level switcher on the right, press , or . , or hold Shift and scroll. Levels below ground show the basements added in Build 42, all the way down to the deepest caves.	使用右侧的楼层选择器，按逗号键（,）或句号键（.），也可以按住 Shift 滚动鼠标滚轮。切换到地下楼层即可查看 B42 新增的地下室，还能一直往下探索到最深的洞穴。
+How do I share a location?	怎么分享位置？
+Click the coordinate readout at the bottom of the screen to copy a link to the current view. Links in the form #XxYxZoom or ?XxY open the map at that exact square.	点击屏幕底部的坐标即可复制当前视图的链接。使用 #XxYxZoom 或 ?XxY 格式的链接可直接定位到指定方格。
+Where are the item stats and crafting recipes?	在哪里查看物品属性和制作配方？
+In the {items}: every Build 42 item with its stats, crafting recipes in both directions and the places where it spawns.	在{items}中可以查看 B42 各种物品的属性、制作方法、能用它制作的物品和刷新地点。
+In the	打开
+: every Build 42 item with its stats, crafting recipes in both directions and the places where it spawns.	即可查看 B42 各种物品的属性、制作方法、能用它制作的物品和刷新地点。
+Is this the official map?	这是官方地图吗？
+No. This is an independent, unofficial fan project and is not affiliated with, endorsed by, or connected to The Indie Stone. The map is free for everyone, with nothing paywalled. Rendered with {pzmap2dzi} (MIT), viewer built on {openseadragon} (BSD).	这是玩家独立制作的非官方地图，与 The Indie Stone 无隶属或合作关系，也未获其背书。地图所有内容均可免费使用。地图使用 {pzmap2dzi}（MIT 许可）渲染，查看器基于 {openseadragon}（BSD 许可）开发。
+No. This is an independent, unofficial fan project and is not affiliated with, endorsed by, or connected to The Indie Stone. The map is free for everyone, with nothing paywalled. Rendered with	这是玩家独立制作的非官方地图，与 The Indie Stone 无隶属或合作关系，也未获其背书。地图所有内容均可免费使用。地图使用
+(MIT), viewer built on	（MIT 许可）渲染，查看器基于
+(BSD).	（BSD 许可）开发。
+Shortcuts: Shift+scroll or , / . to change floor. Click the coordinates to copy a link to the current view.	按住 Shift 滚动鼠标滚轮，或按逗号键（,）和句号键（.）切换楼层。点击坐标即可复制当前视图的链接。
+Close	关闭
+Change language	切换语言
+Languages	语言
+# 搜索与菜单
+Search towns, streets and places	搜索城镇、街道和地点
+Search the map	搜索地图
+Close search	关闭搜索
+Show all	显示全部
+Clear category filter	清除分类筛选
+Search the item database for {query}	在物品库中搜索“{query}”
+Opens the item page in a new tab	在新标签页打开物品详情
+City	城市
+Town	城镇
+River	河流
+Forest	森林
+Lake	湖泊
+Place	地点
+Item	物品
+Street	街道
+Highway	公路
+Railroad	铁路
+Street names	街道名称
+Street lines	街道线条
+Item database	物品库
+Map options	地图设置
+Log in	登录
+Account	账号
+Points of interest	兴趣点
+Imperial units (mi)	英制单位（英里）
+Layers	图层
+Labels	标注
+Controls	控制
+View	视图
+Ground	地面层
+Level {n}	地上 {n} 层
+Basement {n}	地下 {n} 层
+Floor up	上一层
+Floor down	下一层
+Choose floor	选择楼层
+Walls down	隐藏墙体
+Walls	墙体
+Wall opacity	墙体不透明度
+Cell grid	区块网格
+Zoom in	放大
+Zoom out	缩小
+# 实时位置
+My position	我的位置
+My position (GPS)	我的位置（GPS）
+New: see your live position on the map	新功能！在地图上查看实时位置
+See your position live, share to other devices	查看实时位置并共享到其他设备
+Install the mod	安装模组
+Enable it in the game.	在游戏中启用该模组。
+Open Steam Workshop	打开 Steam 创意工坊
+Pick your Zomboid folder	选择 Zomboid 文件夹
+Usually C:\Users\YourName\Zomboid	通常位于 C:\Users\YourName\Zomboid
+Pick folder	选择文件夹
+Want it on your phone too?	想在手机上查看位置？
+Log in on this PC and on your phone with the same email, and keep this tab open while you play.	在这台电脑和手机上使用同一邮箱登录。玩游戏时请保持此标签页打开。
+Log in on this PC	在这台电脑上登录
+Live mode	实时模式
+Live mode needs a desktop Chromium browser such as Chrome or Edge.	实时模式需要使用基于 Chromium 的桌面浏览器，例如 Chrome 或 Edge。
+Brave ships this feature switched off. Enable brave://flags/#file-system-access-api, relaunch Brave and try again.	Brave 默认关闭了此功能。请启用 brave://flags/#file-system-access-api，重启 Brave 后重试。
+Linux, Steam Deck or Mac?	使用 Linux、Steam Deck 或 Mac？
+Linux: /home/YourName/Zomboid	Linux 路径为 /home/YourName/Zomboid
+Steam Deck: /home/deck/Zomboid	Steam Deck 路径为 /home/deck/Zomboid
+Flatpak Steam: ~/.var/app/com.valvesoftware.Steam/Zomboid (hidden folder, press Ctrl+H in the file dialog)	Flatpak 版 Steam 路径为 ~/.var/app/com.valvesoftware.Steam/Zomboid（隐藏文件夹，在文件选择框中按 Ctrl+H 显示）
+Mac: /Users/YourName/Zomboid	Mac 路径为 /Users/YourName/Zomboid
+No folder picked. If the browser refused your choice, pick the Zomboid folder itself, not your whole user folder.	尚未选择文件夹。如果浏览器拒绝访问，请直接选择 Zomboid 文件夹，避免选中整个用户目录。
+That does not look like your Zomboid folder. Pick the one that contains Saves and console.txt.	这似乎不是 Zomboid 文件夹。请选择包含 Saves 和 console.txt 的文件夹。
+Drop your Zomboid folder here	把 Zomboid 文件夹拖到此处
+Saved position, not live	存档位置（非实时）
+Waiting for the game…	正在等待游戏启动…
+Could not read your position. Pick the source again.	无法读取位置，请重新选择数据来源。
+That does not look like a players.db file.	这似乎不是 players.db 文件。
+Dead	已死亡
+Center on map	在地图上居中
+Stop	停止
+Share with my devices	共享给我的设备
+Log in to share with your devices	登录后可向自己的设备共享位置
+Already picked the folder on another device?	已在另一台设备上选择了文件夹？
+Connect	连接
+Log in to follow your PC character	登录后可跟踪电脑上的角色
+Live from your PC	正在同步电脑上的实时位置
+Sharing ended on your PC	电脑已停止共享
+Following is temporarily unavailable. Try again later.	暂时无法跟踪，请稍后重试。
+Your PC is connected. Waiting for the game…	电脑已连接，正在等待游戏启动…
+No PC is sharing on this account yet	此账号下还没有电脑在共享位置
+On your game PC, open this map, log in as {email} and pick your Zomboid folder in My position. Keep that tab open while you play.	请在运行游戏的电脑上打开此地图，使用 {email} 登录，然后在“我的位置”中选择 Zomboid 文件夹。玩游戏时请保持该标签页打开。
+On your game PC, open this map, log in as {email} and pick your Zomboid folder in My position. Keep that tab open while you play. Make sure the game is running and not paused.	请在运行游戏的电脑上打开此地图，使用 {email} 登录，然后在“我的位置”中选择 Zomboid 文件夹。玩游戏时请保持该标签页打开，并确保游戏正在运行且未暂停。
+Connecting…	正在连接…
+Want this on your phone? Log in on this PC too	想在手机上查看位置？请在这台电脑上也登录
+Ready. On your phone, log in as {email} and press Connect. Keep this tab open while you play.	已准备就绪。在手机上使用 {email} 登录，点击“连接”。玩游戏时请保持此标签页打开。
+Devices watching now: {n}	当前有 {n} 台设备正在查看
+Another tab or device on your account is sharing now.	此账号下的另一个标签页或设备正在共享位置。
+Sharing could not start. Reload this page.	无法开启共享，请刷新页面。
+Click to reconnect your game folder	点击重新连接游戏文件夹
+Reconnect folder	重新连接文件夹
+Make sure the game is running and not paused.	请确保游戏正在运行且未暂停。
+My character:	我的角色
+Other players on your server	同一服务器的其他玩家
+Center on {name}	将 {name} 移至地图中心
+# 图层和坐标
+Zombie density	僵尸密度
+At the start of a new world, not live	显示新世界创建时的密度（非实时）
+Privacy	隐私说明
+Hide interface	隐藏界面
+Show interface	显示界面
+Coordinates, click to copy link	坐标，点击复制链接
+Cell	区块
+Rel	相对坐标
+Link copied	链接已复制
+Copy failed	复制失败
+Random loot, not guaranteed	随机刷新，未必能找到
+Possible sledgehammer	可能有大锤
+Not affiliated with The Indie Stone	与 The Indie Stone 无隶属关系
+Possible basements	潜在地下室
+Possible basement	可能有地下室
+Cell {x}x{y}	区块 {x}x{y}
+, Cell {cx}x{cy}, Rel {rx}x{ry}	，区块 {cx}x{cy}，相对坐标 {rx}x{ry}
+# 反馈
+Feedback	反馈
+Report type	反馈类型
+Bug	问题
+Idea	建议
+What happened, or what would make the map better?	遇到了什么问题？对地图有什么改进建议？
+Your email (optional, if you want a reply)	邮箱（选填，如需回复请填写）
+A link to your current map view is included automatically.	将自动附上当前地图视图的链接。
+Send	发送
+Write a few words first.	请再写几句。
+Please wait a minute before sending another report.	请等待一分钟后再提交反馈。
+Sending is temporarily unavailable. Please try again later.	发送功能暂时不可用，请稍后重试。
+Sending…	正在发送…
+Thanks, sent!	已发送，谢谢反馈！
+Could not send right now. Please try again later.	暂时无法发送，请稍后重试。
+# 绘图
+Drawing tools	绘图工具
+Marker	记号笔
+Heart stamp	爱心印章
+Erase a drawing	擦除一处绘图
+Erase all	全部擦除
+Erase all drawings ({n})?	确定擦除全部 {n} 处绘图？
+Color and width	颜色与粗细
+Red	红色
+Orange	橙色
+Yellow	黄色
+Green	绿色
+Cyan	青色
+Blue	蓝色
+Purple	紫色
+White	白色
+Thin	细
+Medium	中
+Thick	粗
+Undo	撤销
+Redo	重做
+Undo (Ctrl+Z)	撤销（Ctrl+Z）
+Redo (Ctrl+Y)	重做（Ctrl+Y）
+Undo (⌘Z)	撤销（⌘Z）
+Redo (⇧⌘Z)	重做（⇧⌘Z）
+More	更多
+Erase	擦除
+Cancel	取消
+All drawings erased	已擦除全部绘图
+Export drawings	导出绘图
+Import drawings	导入绘图
+Import drawings ({n}): merge them with yours or replace yours?	即将导入 {n} 处绘图。要与现有绘图合并，还是替换现有绘图？
+Merge	合并
+Replace	替换
+Drawings imported ({n})	已导入 {n} 处绘图
+No new drawings in this file	文件中没有新的绘图
+This is not a drawings file from this map	请选择从此地图导出的绘图文件
+The file is too large (2 MB max)	文件过大（最大 2 MB）
+# 支持地图
+Support the map	支持地图
+Heart upgrade	爱心装饰包
+This map does not need donations. Server costs are covered, and everything here stays free for everyone.	地图无需捐款。服务器费用已有保障，所有内容都会继续免费开放。
+But someone else may need your help. If you want to donate, the best place is a charity organization of your choice.	也许还有其他人需要你的帮助。如果你愿意捐款，建议直接捐给自己信任的慈善机构。
+And if you feel like supporting the map, you can buy the cosmetic heart upgrade below. I will forward all proceeds to animal welfare charities. It gives you two effects: gentle floating hearts around the search bar and a heart stamp in the drawing tools.	如果你想支持这张地图，可以购买下方的爱心装饰包。我会把全部收益转捐给动物福利慈善机构。购买后，搜索栏周围会有轻轻飘动的爱心，绘图工具里也会多一枚爱心印章。
+Price	价格
+Other	其他
+Amount in USD	金额（美元）
+Custom amount in US dollars	自定金额（美元）
+Payment frequency	付款频率
+Once	一次性
+Monthly	每月
+Custom amounts are one time only.	自定金额仅支持一次性付款。
+Buy	购买
+Buy for {amount} monthly	每月支付 {amount}
+Buy for {amount}	支付 {amount} 购买
+Payments are processed by Stripe. The upgrade is linked to the email you use at checkout. Log in with that email to activate it on any device. We store your email only for that.	付款由 Stripe 处理。装饰包与付款时填写的邮箱绑定。在任意设备上用该邮箱登录即可激活。网站仅为此目的保存你的邮箱。
+Preview of floating hearts around the search bar	搜索栏周围的飘浮爱心预览
+Preview of the heart stamp drawing tool	绘图工具中的爱心印章预览
+Floating hearts	飘浮爱心
+Opening secure checkout…	正在打开安全付款页面…
+Checkout is temporarily unavailable. Please try again later.	暂时无法付款，请稍后重试。
+Too many attempts. Please wait a bit and try again.	尝试次数过多，请稍候重试。
+Could not start checkout. Please try again.	无法打开付款页面，请重试。
+Checkout was canceled. Nothing was charged.	已取消付款，未扣费。
+Thank you	谢谢支持
+Your heart upgrade went through. I will forward all proceeds to animal welfare charities.	爱心装饰包购买成功。我会将全部收益转捐给动物福利慈善机构。
+To activate the upgrade, log in with the email you used at checkout. A new purchase can take a minute to show up.	请使用付款时填写的邮箱登录以激活装饰包。新订单可能需要一分钟才会显示。
+Your heart upgrade is active. Enjoy the hearts.	爱心装饰包已激活，尽情享用吧！
+Upgrade recorded for {email}. Log in with that address to activate it.	装饰包已绑定到 {email}。使用该邮箱登录即可激活。
+# 账号
+Enter your email and we will send you a login link. No password needed.	输入邮箱即可接收登录链接，无需密码。
+you@example.com	例如 you@example.com
+Send link	发送链接
+Check your inbox. We sent a login link to {email}. The link is valid for 15 minutes. Open it on this device, in this same browser.	登录链接已发送至 {email}，请查收。链接有效期为 15 分钟，请在当前设备上用同一浏览器打开。
+Check your inbox. We sent a login link to	登录链接已发送至
+. The link is valid for 15 minutes. Open it on this device, in this same browser.	，请查收。链接有效期为 15 分钟，请在当前设备上用同一浏览器打开。
+Nothing arrived? Check your spam folder, or send the link again.	没收到？请检查垃圾邮件文件夹，或重新发送链接。
+Send again	重新发送
+Send again in {s} s	{s} 秒后重发
+Send again in {m} min	{m} 分钟后重发
+New link sent.	新链接已发送。
+Logged in as {email}	当前登录邮箱为 {email}
+Logged in as	当前登录邮箱为
+Continue to map	返回地图
+Log out	退出登录
+Enter a valid email address.	请输入有效的邮箱地址。
+Too many requests. Please try again later.	请求过于频繁，请稍后重试。
+Login did not complete. Enter your email to get a new link.	登录未完成。请输入邮箱获取新链接。
+That login link has expired. Enter your email to get a new one.	登录链接已过期。请输入邮箱获取新链接。
+# 标注样式和距离
+Category icons	分类图标
+m	米
+km	千米
+ft	英尺
+mi	英里
+{n} m	{n} 米
+{n} km	{n} 千米
+{n} ft	{n} 英尺
+{n} mi	{n} 英里
+Label size	标注大小
+Small	小
+Large	大
+Label color	标注颜色
+Dark	深色
+# 隐私说明
+Privacy | Project Zomboid B42 Map	隐私说明 | 《僵尸毁灭工程》B42 地图
+projectzomboidmap.com, last updated 1 October 2026.	projectzomboidmap.com，最近更新于 2026 年 10 月 1 日。
+This is a free, unofficial map for Project Zomboid. It works without an account, and most of what it does happens in your browser. This page lists everything the site keeps and everything it never sees.	这是一张免费的《僵尸毁灭工程》非官方地图。无需账号即可使用，大部分操作都在你的浏览器中完成。本页介绍网站保存哪些数据，以及哪些数据网站根本无法看到。
+Using the map	使用地图时
+Your map view, language, drawings and settings are stored in your browser (local storage), not on our servers. The hosting provider keeps standard server logs (IP address, request URL, browser type) for a short time to run and protect the service.	地图视图、语言、绘图和设置都保存在浏览器的本地存储中，网站服务器不保存这些信息。为维持服务运行并保障安全，托管服务商会短期保留标准服务器日志，包括 IP 地址、请求网址和浏览器类型。
+Live position and the companion mod	实时位置和配套模组
+The companion mod writes your character's position to a small file on your own computer. The site reads that file locally; nothing is uploaded. If you log in and turn on sharing with your devices, your position is relayed between your own logged-in devices through our server while a device is watching. Positions are never stored: the relay keeps only the latest one in memory for a few seconds. We keep an aggregate count of sharing time per account per day to watch costs.	配套模组将角色位置写入你电脑上的一个小文件，网站在本地读取该文件，不会上传。如果你登录并开启设备间位置共享，当其他设备正在查看时，网站服务器会在你已登录的设备间转发位置。服务器只在内存中保留最新位置几秒钟，不会存档。为监控成本，网站会按账号统计每天的共享总时长。
+Accounts	账号
+Logging in uses a magic link sent to your email address. We store the email, the time of login, a session token, and a hashed form of your IP address for a short time to limit login attempts. You can log out from the account panel at any time; sessions expire on their own.	网站会向你的邮箱发送免密登录链接。为限制登录尝试次数，网站会短期保存邮箱、登录时间、会话令牌和 IP 地址的哈希值。你可以随时在账号面板退出登录，会话也会自动到期。
+The feedback form sends your message, your current map link and, if you add it, your email to the site owner's mailbox. It is used only to answer you or fix the problem.	反馈表单会将留言、当前地图链接和你自愿填写的邮箱发送至站长邮箱。这些信息仅用于回复你或解决问题。
+Analytics	访问统计
+The site uses Google Analytics to count visits and see which parts of the map are used. Google sets its own cookies for this.	网站使用 Google Analytics 统计访问量，了解地图各部分的使用情况。Google 会为此设置自己的 Cookie。
+How Google uses data from sites that use its services.	了解 Google 如何使用接入其服务的网站所提供的数据。
+Cookies	Cookie 的使用
+One cookie keeps you logged in when you have an account. Google Analytics sets its own. Third-party vendors, including Google, use cookies to serve ads based on your visits to this and other sites. You can opt out of personalized ads in	网站使用一个 Cookie 让账号保持登录。Google Analytics 会另行设置 Cookie。包括 Google 在内的第三方服务商使用 Cookie，根据你对本站及其他网站的访问记录投放广告。如需关闭个性化广告，可前往
+Google's ad settings	Google 广告设置
+or at	或访问
+Your choices	你可以采取的操作
+Stop live sharing or log out at any time from the map's account and position panels.	随时在地图的位置面板停止实时共享，或在账号面板退出登录。
+Ask for your account and its data to be deleted, or ask what we hold about your email, through the Feedback button on the map. We answer from the owner's mailbox.	点击地图上的“反馈”，可以要求删除账号及相关数据，或查询网站保存了哪些与邮箱有关的信息。站长会通过邮箱回复。
+Block analytics and ads with your browser's tracking settings or an ad blocker; the map keeps working.	使用浏览器的跟踪防护设置或广告拦截工具阻止访问统计和广告。地图仍可正常使用。
+Thanks to The Indie Stone for creating	感谢 The Indie Stone 开发了
+, which made this possible. This is an unofficial fan project, not affiliated with or endorsed by The Indie Stone.	，让这张地图得以诞生。这是玩家制作的非官方项目，与 The Indie Stone 无隶属关系，也未获其背书。
+Back to the map	返回地图
+# 地图加载异常与查看器提示
+No map tiles found.	未找到地图瓦片。
+Expected	预期路径为
+Run the pzmap2dzi test render first, then reload.	请先运行 pzmap2dzi 的测试渲染，再刷新页面。
+map_info.json not found at {url} (HTTP {status})	未在 {url} 找到 map_info.json（HTTP {status}）
+map_info.json missing numeric field "{field}"	map_info.json 缺少数值字段“{field}”
+Failed to fetch	网络请求失败
+Sorry, we don't support Deep Zoom Collections!	暂不支持 Deep Zoom 图像集。
+Hmm, this doesn't appear to be a valid Deep Zoom Image.	这似乎不是有效的 Deep Zoom 图像。
+Sorry, we don't support {format}-based Deep Zoom Images.	暂不支持基于 {format} 格式的 Deep Zoom 图像。
+It looks like a security restriction stopped us from loading this Deep Zoom Image.	安全限制阻止了 Deep Zoom 图像加载。
+This space unintentionally left blank ({status} {reason}).	此处未能显示图像（{status} {reason}）。
+Unable to open {image}: {message}	无法打开 {image}（{message}）
+Toggle full page	切换整页显示
+Go home	返回初始视图
+Next page	下一页
+Previous page	上一页
+Rotate left	逆时针旋转
+Rotate right	顺时针旋转
+Flip Horizontally	水平翻转
+Use two fingers to pan the image	用双指平移图像
+Use {key} + scroll to zoom the image	按住 {key} 滚动滚轮缩放图像

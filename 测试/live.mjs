@@ -1,0 +1,173 @@
+import {launch,root} from './browser.mjs';
+import {join} from 'node:path';
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const origin='https://projectzomboidmap.com';
+const which=process.argv[2]||'chrome';
+const {ctx,page,dev,id}=await launch(which);
+const path = name=>join(root,'.cache',which+'-'+name);
+const result={browser:which,version:ctx.browser().version(),tests:[],unexpected:[],errors:[]};
+const pass=(s)=>{result.tests.push(s);console.log('OK',s);};
+const show=async name=>page.screenshot({path:path(name+'.png'),timeout:7500});
+const wait=ms=>page.waitForTimeout(ms);
+const loc=s=>page.locator(s);
+const read=s=>loc(s).first().textContent();
+const click=async s=>loc(s).first().click();
+const byText=async (sel,re)=>assert.match((await read(sel)).trim(),re);
+const goto=async route=>{await page.goto(origin+route,{waitUntil:'domcontentloaded',timeout:35000});await loc('html[data-pzzh]').waitFor({state:'attached'});};
+let tiles=0;
+page.setDefaultTimeout(7000);
+page.on('pageerror',e=>{console.log('pageerror',e.message);result.errors.push(e.message)});
+page.on('requestfailed',req=>{
+  const url=new URL(req.url());
+  if(!/projectzomboidmap[.]com$/.test(url.host)||req.resourceType()==='image')return;
+  console.log(req.failure()?.errorText,url.pathname.slice(0,80));
+});
+page.on('response',res=>{if(res.status()===200&&res.url().includes('tiles.projectzomboidmap.com')&&res.headers()['content-type']?.startsWith('image/'))tiles++;});
+await ctx.route('**/*',route=>{
+  const req=route.request();
+  const url=new URL(req.url());
+  if(!['projectzomboidmap.com','tiles.projectzomboidmap.com'].includes(url.hostname)||req.method()!=='GET')return route.abort();
+  return route.continue();
+});
+async function leftovers(label) {
+  const texts=await page.evaluate(()=>{
+    const nodes=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+    const candidates=new Set();
+    while(nodes.nextNode()){
+      const e=nodes.currentNode.parentElement;
+      if(!e||e.closest('script,style,code,pre,kbd,nav#lang-nav,.ad-slot,.lang-item,svg,textarea,.pzzh-results,iframe'))continue;
+      const v=nodes.currentNode.data.trim();
+      if(/[a-zA-Z]{3}/.test(v)&&!/\p{Script=Han}/u.test(v))candidates.add(v.slice(0,150));
+    }
+    return [...candidates];
+  });
+  result.unexpected.push([label,texts]);console.log(label,texts.slice(0,15));
+}
+try{
+  await goto('/#10620x9550x80');
+  await loc('#ui .menu-toggle').waitFor({timeout:30000});
+  const q=loc('#ui .search-input');
+  assert.equal(await q.getAttribute('placeholder'),'搜索城镇、街道和地点');
+  await loc('.map-label.town').first().waitFor({state:'attached'});
+  const names=await loc('.map-label.town,.map-label.city').allTextContents();
+  assert.ok(names.includes('罗斯伍德')&&names.includes('马尔德劳'));
+  await leftovers('地图');pass('地图与城镇标注');
+  await click('.menu-toggle');await wait(2100);await show('map');
+  await byText('.menu-pop',/兴趣点/);
+  await click('.menu-toggle');
+  await click('.lvl-badge');await byText('.lvl-popover',/地下 1 层/);await click('.lvl-badge');
+  await click('.lvl-btn[data-dir="-1"]');await byText('.lvl-badge',/B1/);
+  await click('.lvl-btn[data-dir="1"]');await byText('.lvl-badge',/地面/);
+  await click('.draw-toggle');
+  assert.ok((await loc('.dt-pen').getAttribute('aria-label')).match(/[\u4e00-\u9fff]/));
+  if(!(await loc('.draw-canvas').evaluate(c=>c.classList.contains('active'))))await click('.dt-pen');
+  await page.mouse.move(680,415);await page.mouse.down();await page.mouse.move(740,490,{steps:8});await page.mouse.up();
+  const drawings=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('pz-drawings-v1')||'{}').strokes?.length||0);
+  assert.equal(await drawings(),1);
+  await click('.draw-toggle');
+  pass('设置、地下室、楼层与绘图工具');
+  await click('.site-chip');await byText('#about-modal',/地图/);await click('#about-modal .modal-close');
+  await click('.feedback-chip');await byText('.modal-backdrop:visible',/反馈/);
+  assert.match(await loc('.fb-text').first().getAttribute('placeholder'),/[\u4e00-\u9fff]/);await page.keyboard.press('Escape');
+  await click('.menu-toggle');await click('.menu-item-login');
+  await byText('.account-modal',/登录/);await page.keyboard.press('Escape');
+  await click('.zc-pos');await byText('.pos-modal',/位置/);await page.keyboard.press('Escape');
+  pass('说明、反馈、账号及定位弹窗');
+  await q.focus();
+  const tabSession=await ctx.newCDPSession(page);
+  await tabSession.send('Input.imeSetComposition',{text:'ma',selectionStart:2,selectionEnd:2});
+  assert.equal(await loc('#search-listbox').isVisible(),false);
+  await tabSession.send('Input.insertText',{text:'马镇'});
+  await byText('#search-listbox',/马尔德劳/);await q.press('Escape');
+  await q.fill('北主街');assert.equal(await loc('.pzzh-results:visible button').count(),2);
+  await q.press('ArrowDown');await q.press('Enter');
+  assert.match(await q.inputValue(),/北主街/);await q.press('Escape');
+  await q.fill('五金店');await q.fill('汽车');await q.press('Escape');
+  pass('输入法组合、同名候选与键盘操作');
+  await q.fill('马');await q.fill('马镇');
+  const list='#search-listbox';
+  await byText(list,/马尔德劳/);
+  assert.equal(await q.inputValue(),'马镇');
+  console.log('town',await read(list));
+  await q.press('Enter');await wait(1200);
+  console.log('Muldraugh',page.url(),await q.inputValue());
+  assert.equal(await q.inputValue(),'马尔德劳');
+  const cnUrl=new URL(page.url()).hash;
+  await q.fill('玫瑰镇');await byText(list,/罗斯伍德/);await q.press('Enter');await wait(950);
+  assert.notEqual(new URL(page.url()).hash,cnUrl);
+  await q.fill('Muldraugh');await q.press('Enter');await wait(1100);
+  assert.equal(new URL(page.url()).hash,cnUrl);
+  pass('中文俗称、英文定位与坐标一致');
+  const beforeZoom=page.url();await click('[data-act="in"]');await wait(850);
+  assert.notEqual(page.url(),beforeZoom);
+  const beforeDrag=page.url();await page.mouse.move(600,410);await page.mouse.down();await page.mouse.move(790,470,{steps:14});await wait(140);await page.mouse.up();await wait(850);
+  assert.notEqual(page.url(),beforeDrag);
+  pass('缩放及拖动');
+  await q.fill('警局');await byText(list,/警察局/);await show('search');
+  await click('#search-listbox .search-cat');await byText('.fc-label',/警察局/);
+  await click('.fc-clear');await q.fill('玫瑰镇加油站');await byText(list,/加油站/);
+  await q.fill('橡树街');await loc('#search-listbox .si-name').filter({hasText:/^橡树街$/}).first().waitFor({timeout:10000});
+  await q.press('Escape');
+  pass('类别、城镇组合查询与街道');
+  await q.fill('水瓶');await loc('#search-listbox a[href="/items/water-bottle/"]').waitFor({timeout:15000});
+  await byText('#search-listbox a[href="/items/water-bottle/"]',/水瓶/);
+  await q.press('Escape');
+  pass('地图内物品联查');
+  const canvasCheck=await page.evaluate(()=>{
+    const check=(className,en,cn)=>{
+      const c=document.createElement('canvas');c.className=className;
+      const ctx=c.getContext('2d');ctx.font='16px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+      return ctx.measureText(en).width===ctx.measureText(cn).width;
+    };
+    return [check('streets-canvas','Oak St','橡树街'),check('','Oak St','橡树街'),check('basements-canvas','Possible basement','可能有地下室'),check('grid-canvas','Cell 2x3','区块 2x3'),!check('draw-canvas','Oak St','橡树街')];
+  });
+  assert.deepEqual(canvasCheck,[true,true,true,true,true]);pass('街道、离屏缓存、区块和地下室画布');
+  await click('.lang-toggle');await click('#lang-nav a[lang="en"]');
+  await page.waitForFunction(()=>!document.documentElement.hasAttribute('data-pzzh') && document.querySelector('.search-input')?.placeholder.startsWith('Search'),undefined,{timeout:25000});
+  await click('.lang-toggle');await click('#lang-nav .pzzh-choose');
+  await loc('html[data-pzzh]').waitFor({state:'attached',timeout:20000});
+  await loc('#ui .search-input').waitFor({timeout:20000});
+  assert.equal(await drawings(),1);
+  pass('中英文切换与刷新恢复');
+  await goto('/items/');
+  await leftovers('物品首页');
+  const sq=loc('#q2');await sq.fill('水瓶');
+  const water=loc('.pzzh-results:visible a[href="/items/water-bottle/"]');
+  await water.waitFor();await water.click();
+  await loc('.ids code').first().waitFor();
+  await byText('h1',/水瓶/);
+  await byText('.ids code',/Base[.]/);
+  const copy=await loc('.ids .copy-btn').first().getAttribute('data-copy');
+  assert.ok(copy.startsWith('Base.'));
+  await show('item');await leftovers('水瓶');pass('物品中文检索、详情和原始 ID');
+  await goto('/items/gas-can/');await byText('h1',/汽油/);await byText('#stats',/[属数]/);
+  await byText('#loot',/[\u4e00-\u9fff]/);await leftovers('汽油罐');
+  await goto('/items/bread/');await leftovers('面包');await show('bread');
+  await goto('/items/category/food/');await byText('h1',/[\u4e00-\u9fff]/);await leftovers('食品分类');
+  pass('物品属性、刷新地点、配方与分类');
+  await goto('/privacy/');await byText('h1',/隐私/);await leftovers('隐私');
+  pass('隐私说明');
+  const {targetInfos}=await dev.send('Target.getTargets',{filter:[{type:'tab'}]});
+  const targetInfo=targetInfos.find(t=>t.type==='tab' && t.url===page.url()) || targetInfos.find(t=>t.type==='tab');
+  assert.ok(targetInfo,'No test tab found');
+  for(const expected of ['Privacy','隐私']){
+    await dev.send('Extensions.triggerAction',{id,targetId:targetInfo.targetId});
+    await page.waitForFunction(s=>document.querySelector('h1')?.textContent.includes(s),expected,{timeout:10000});
+    await page.waitForLoadState('domcontentloaded');
+  }
+  pass('扩展工具栏一键切换');
+  await page.goto('about:blank');
+  assert.equal(await loc('html').getAttribute('data-pzzh'),null);
+  pass('其他页面不起作用');
+  result.complete=true;
+} catch(e) {
+  console.error(e.stack);console.log('page',page.url(),(await loc('body').innerText().catch(()=>'' )).slice(0,400));
+  await show('error').catch(()=>{});process.exitCode=1;
+} finally {
+  result.tiles=tiles;
+  fs.writeFileSync(path('test.json'),JSON.stringify(result,null,2));
+  console.log('tiles',tiles);
+  await ctx.close();
+}
+

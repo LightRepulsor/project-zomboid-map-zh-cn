@@ -1,0 +1,137 @@
+# 英文原名	中文显示	常用别名（空格分隔）
+# 优先使用 Translate/CN/MapLabel.json 中的地名。异体译名可放在别名中。
+Louisville	路易斯维尔	路易斯 路城 路易维尔 路市 路易斯维尔市 路易城 路易镇 LV
+West Point	西点镇	西点 西镇 WP
+Riverside	河畔镇	河畔 河边镇 河镇 RS
+Muldraugh	马尔德劳	马镇 马尔德罗 马尔德劳镇 马德劳 马尔镇 木镇
+Brandenburg	勃兰登堡	布兰登堡 勃镇 布镇 勃堡
+Ekron	以革伦	埃克伦 埃克隆 以镇
+Irvington	欧文顿	欧文镇 欧文敦 欧镇 赛马镇
+Echo Creek	回音溪	回声溪 回音镇 回音溪镇 回音 生态镇
+March Ridge	三月岭	三月镇 行军岭 行军镇
+Fallas Lake	法拉斯湖镇	法拉斯湖 费拉斯湖 法拉湖 湖镇 乡村镇
+Rosewood	罗斯伍德	玫瑰镇 玫瑰木 玫瑰木镇 玫瑰 罗斯伍德镇 罗斯伍德市 RW
+Valley Station	山谷站	山谷镇 谷地站 山谷车站
+Ohio River	俄亥俄河	俄州河 俄亥俄
+Salt River	咸水河	盐河 盐水河
+# 其他地标。已核对 Translate/CN/IG_UI.json 中的商标及地名。
+Dark Wallow Lake	暗洼湖	黑沼湖
+Hog Wallow Forest	野猪洼森林	野猪林
+Kentucky State Prison	肯塔基州立监狱	州立监狱 玫瑰镇监狱 监狱
+Doe Valley Forest	雌鹿谷森林	鹿谷林 鹿谷森林
+Doe Valley Lake	雌鹿谷湖	鹿谷湖
+Jefferson Forest	杰斐逊森林	杰弗逊森林
+Louisville International Airport	路易斯维尔国际机场	路城机场 机场
+Louisville Expo Center	路易斯维尔会展中心	展览中心 博览中心
+Louisville State University	路易斯维尔州立大学	路易维尔州立大学 路城大学
+Grand Ohio Mall	俄亥俄购物中心	大俄亥俄购物中心 俄亥俄商场 路城商场 大商场
+Iroquois Park	易洛魁公园	伊洛奎公园
+Crossroads Mall	十字路口购物中心	十字路口商场 十字商场 购物商城 山谷商场
+Fossoil Field	福索石油球场	棒球场 体育场
+Havisham Hotel	哈维沙姆酒店	大酒店
+Chapelmount Downs	礼拜山赛马场	赛马场
+St. Michael's Cathedral	圣米迦勒大教堂	天主教堂 圣迈克尔大教堂
+Cardinal Plaza	红雀广场	红衣主教广场
+Louisville General Hospital	路易斯维尔综合医院	路城医院 总医院 大医院
+St. Peregrin Hospital	圣佩里格林医院	圣佩雷格林医院
+Louisville Bruiser Factory	路易斯维尔布鲁瑟工厂	棒球棒厂 球棒厂
+Irvington Speedway	欧文顿赛车场	赛道 赛车场 赛车道
+Bright Valley Trailer Park	明谷拖车营地	明亮谷拖车公园 房车营地 拖车区
+PS Delilah	德莉拉号明轮船	轮船 蒸汽船 游轮
+Knox Boundary Camp	诺克斯边境营地	封锁区 军营 军事营地 军事检查站 路城哨卡
+Coalfield	煤田镇	煤矿镇 煤镇
+Wadsworth Lake	沃兹沃思湖	沃兹沃斯湖
+Sunderland Hills Sanatorium	桑德兰山疗养院	疗养院
+West Maple Country Club	西枫郊野俱乐部	乡村俱乐部 高尔夫球场 西枫乡村俱乐部
+Dixie Trailer Park	迪克西拖车营地	迪克西拖车公园 房车营地 拖车区
+Trainyard	铁路调车场	火车站 列车编组站 铁路货场
+McCoy's Logging	麦考伊伐木场	伐木厂 伐木公司 锯木厂 木材厂 马镇木材厂
+Pondview Shopping Center	塘景购物中心	塘景商场 商城
+Scenic Grove Trailer Park	景林拖车营地	景林拖车公园 房车营地 拖车区
+Deerhead Lake	鹿首湖	鹿头湖
+Pony Roam-O	小马漫步马场	马场
+Meadshire Estate	米德郡庄园	庄园 豪宅
+Louisville Train Station	路易斯维尔火车站	路城车站 路城火车站
+Brandenburg Detention Center	勃兰登堡拘留所	布兰登堡看守所 拘留中心 监狱
+Camp Fitzgerald	菲茨杰拉德营地	露营地
+Camp Arthur	亚瑟营地	露营地
+Camp Camus	加缪营地	卡缪营地 露营地
+# 互动地图地点类别
+Army Surplus	军需用品店	军品店 军需店 军用品店 军剩店 军用物资商店 军剩物资店
+Auto Parts Store	汽车配件店	汽配店 车配件店 汽配城
+Auto Repair	汽修厂	修车厂 汽车修理厂 维修店 修车行 汽车维修
+Bakery	面包店	烘焙店 蛋糕房
+Bank	银行
+Bar	酒吧	酒馆
+Barbecue Store	烧烤用品店	烧烤店
+Boathouse	船屋	船库 船坞
+Bookstore	书店	书屋 图书店
+Bowling Alley	保龄球馆	保龄球场
+Brewery	酿酒厂	啤酒厂
+Bunker	地堡	掩体 碉堡 避难所
+Burger Joint	汉堡店	快餐店
+Butcher	肉铺	肉店 屠夫店
+Cafe	咖啡厅	咖啡店 咖啡馆
+Camping Store	露营用品店	野营店 露营店 户外店 户外用品店
+Car Dealership	汽车经销店	车行 4S店 汽车销售店
+Church	教堂	礼拜堂
+Clothing Store	服装店	衣服店 服饰店
+Corner Store	街角商店	便利店 小卖部 杂货店
+Courthouse	法院	法庭
+Dentist	牙科诊所	牙医 牙科医院
+Department Store	百货商店	百货公司 百货大楼 商场
+Diner	小餐馆	饭馆 小餐厅 快餐店
+Distillery	威士忌厂	蒸馏酒厂 烈酒厂
+Drug Den	毒窝	吸毒窝点
+Drug Lab	毒品实验室	制毒窝点 制毒实验室
+Electronics Store	电子产品商店	电子店 电器店 数码店
+Elementary School	小学	小学校
+Fabric Store	布料店	布店 布艺店 纺织品店
+Factory	工厂	厂房
+Farm	农场	农庄 牧场
+Fire Station	消防局	消防站 消防队
+Fishing Supply	渔具店	钓具店 钓鱼店
+Furniture Store	家具店	家居店
+Garden Store	园艺商店	花店 园艺店 农资店
+Gas Station	加油站	油站 加油点 加油
+Gift Shop	礼品店	礼物店 纪念品店
+Grocery Store	杂货店	超市 食品店 生鲜店 商店
+Gun Store	枪械店	枪店
+Gym	健身房	健身馆
+High School	高中	中学
+Hot Dog Stand	热狗摊	热狗店
+Hunting Lodge	狩猎小屋	猎人小屋 狩猎屋
+Ice Cream Shop	冰淇淋店	冰激凌店 冰品店
+Jewelry Store	珠宝店	首饰店
+Laser Tag	镭射枪战馆	激光对战馆
+Leather Goods	皮具店	皮革店
+Library	图书馆	图书室
+Liquor Store	酒类商店	酒铺 酒类专卖店
+Medical Clinic	诊所	医疗诊所 门诊 医院 医疗中心 医务室
+Metal Shop	五金商店	五金店 金属加工店 铁匠铺
+Military Checkpoint	军事检查站	检查站 军事哨卡 军检站 军事关卡
+Motel	汽车旅馆	宾馆 旅店 酒店
+Movie Rental	影片出租店	录像带店 音像店 录像店 影碟店 VHS
+Music Store	音像商店	乐器店 唱片店 音乐商店
+Pawn Shop	当铺	典当行
+Pharmacy	药房	药店 药局
+Pizza Place	披萨店	比萨店 披萨饼店
+Police Station	警察局	警局 派出所 警署
+Post Office	邮政局	邮局 邮政所
+Restaurant	餐厅	餐馆 饭店 饭馆
+School	学校	校园
+Secluded House	偏僻民宅	独栋小屋 隐蔽小屋 林中小屋 隐居屋
+Shoe Store	鞋店	鞋柜
+Slaughterhouse	屠宰场	屠宰厂
+Sledgehammer	可能有大锤	大锤 大铁锤 八十锤 破墙锤
+Spiffo's	斯皮福餐厅	斯皮福快餐 快餐店 浣熊餐厅 浣熊店 汉堡店
+Sports Store	体育用品店	运动商店 体育店 运动用品店
+Theater	剧院	影院 电影院 剧场
+Tobacco Store	烟草店	烟店 香烟店
+Tool Store	工具商店	工具店 五金店 五金工具店
+Toy Store	玩具店
+Veterinarian	兽医诊所	兽医 宠物医院
+Warehouse	仓库	货仓 仓储
+Water Well	水井	井 井水
+Workshop	工坊	车间 作坊 工作坊
+Possible basement	可能有地下室	地下室 地窖

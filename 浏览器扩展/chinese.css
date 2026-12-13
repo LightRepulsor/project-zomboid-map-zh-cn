@@ -1,0 +1,41 @@
+/* Use the site's own palette, native layout and hit areas. */
+html[data-pzzh] body, html[data-pzzh] :is(button, input, textarea, select, .map-label, .mi-label, .si-name) {
+  font-family: system-ui, "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+}
+html[data-pzzh] :is(.map-label, .menu-head, .search-group, .site-chip, .lvl-item, .si-kind, .g-k) {
+  letter-spacing: .015em;
+  text-transform: none;
+}
+html[data-pzzh] .map-labels.icons .map-label.spot .poi-txt { text-box: normal; }
+html[data-pzzh] .map-label.spot .poi-txt { line-height: 1.24; }
+html[data-pzzh] .menu-pop { min-width: min(256px, calc(100vw - 28px)); }
+html[data-pzzh] .modal :is(p,.hint,.pos-step-hint,.pos-step-title) { line-height: 1.58; }
+html[data-pzzh] .modal :is(code,.pos-paths) { overflow-wrap: anywhere; }
+html[data-pzzh] [data-pzzh-hint] { font-size:0 !important; }
+html[data-pzzh] [data-pzzh-hint]::after { content:attr(data-pzzh-hint); font-size:13px; }
+html[data-pzzh] .si-name { flex: 1; min-width: 0; }
+html[data-pzzh] :is(.si-name, .si-kind,.g-v,.loot-name, .stat dd) { overflow-wrap: anywhere; }
+html[data-pzzh] .search-item .si-kind { font-size: 12px; }
+html[data-pzzh] :is(.si-name, .si-kind) { white-space: normal; }
+html[data-pzzh] .lang-toggle > .lang-flag { display:none }
+html[data-pzzh] .lang-toggle::before { content:"中"; font-weight:700; font-size:16px; color:inherit; }
+html[data-pzzh] #lang-nav a[lang=en] { color:inherit; font-weight:400; }
+#lang-nav .pzzh-choose { cursor:pointer; white-space:nowrap; color:inherit; }
+html[data-pzzh] #lang-nav .pzzh-choose { color:var(--accent, #e45745); font-weight:650; }
+.pzzh-mark { width:21px; display:inline-grid; place-items:center; font-weight:700; font-size:14px; }
+html[data-pzzh] .items-body :is(.item-name, .card-name, .chip-tag, h1, h2, h3) { line-height:1.4; }
+html[data-pzzh] .items-body :is(.cat-name, .chip-tag, .item-name) { word-break:normal; }
+html[data-pzzh] .items-body .copy-btn { white-space:nowrap; }
+html[data-pzzh] .items-body .site-link b { white-space:nowrap; }
+html[data-pzzh] .pzzh-results[hidden], html[data-pzzh] .pzzh-muted { display:none !important; }
+html[data-pzzh] .pzzh-results { z-index:5; overflow-y:auto; }
+html[data-pzzh] .pzzh-results button.search-item { width:100%; color:inherit; font:inherit; text-align:left; background:transparent; border:0; cursor:pointer; }
+html[data-pzzh] .pzzh-results .search-item:is(:hover,.active) { background:var(--glass-hover, rgba(132,144,150,.18)); }
+html[data-pzzh] .pzzh-results .si-kind { min-width:max-content; opacity:.8; }
+html[data-pzzh] .pzzh-results .si-kind.pzzh-distinct { min-width:0; max-width:55%; text-align:right; }
+html[data-pzzh] .pzzh-results .search-msg { padding:10px; font-size:13px; }
+@media (max-width: 740px) {
+  html[data-pzzh] .search-item .si-kind { font-size:11px; }
+  html[data-pzzh] .search-input { font-size:14px; }
+}
+
